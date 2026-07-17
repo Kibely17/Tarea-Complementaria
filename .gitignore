@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+
+# Rider / Visual Studio
+.vs/
+.idea/
+*.user
+
+# Local settings
+*.DotSettings.user
